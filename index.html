@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIN90 — هوديز أوفر سايز</title>
+<meta name="description" content="SIN90 — هوديز بوكسي أوفر سايز. اطلب دلوقتي، الدفع ديبوزيت فودافون كاش والباقي عند الاستلام.">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
+  body{background:#0d0d0f;color:#f2f2f2}
+  a{color:inherit;text-decoration:none}
+  header{position:sticky;top:0;background:rgba(13,13,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid #26262b;z-index:10}
+  .bar{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+  .logo{font-size:28px;font-weight:900;letter-spacing:2px}
+  .logo span{color:#e63946}
+  nav a{margin-inline-start:18px;font-size:15px;color:#cfcfd6}
+  nav a:hover{color:#fff}
+  .hero{max-width:1100px;margin:auto;padding:44px 18px 10px;text-align:center}
+  .hero h1{font-size:38px;font-weight:900;line-height:1.3}
+  .hero p{color:#b9b9c2;margin-top:10px;font-size:17px}
+  .offer{display:inline-block;margin-top:18px;background:#e63946;color:#fff;font-weight:800;padding:10px 22px;border-radius:999px;font-size:17px}
+  .offer s{opacity:.75;font-weight:600}
+  section{max-width:1100px;margin:auto;padding:34px 18px}
+  h2{font-size:26px;font-weight:900;margin-bottom:18px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+  .card{background:#16161a;border:1px solid #26262b;border-radius:16px;overflow:hidden}
+  .card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#1e1e24}
+  .card .body{padding:14px}
+  .card h3{font-size:17px;margin-bottom:6px}
+  .price{font-size:20px;font-weight:900;color:#fff}
+  .price s{color:#8a8a94;font-size:15px;font-weight:600;margin-inline-start:8px}
+  .sizes{display:flex;gap:8px;margin:12px 0}
+  .sizes button{flex:1;background:#1e1e24;color:#e8e8ee;border:1px solid #33333c;border-radius:10px;padding:9px 0;font-size:15px;font-weight:700;cursor:pointer}
+  .sizes button.on{background:#e63946;border-color:#e63946;color:#fff}
+  .order-btn{width:100%;background:#fff;color:#0d0d0f;border:none;border-radius:12px;padding:13px;font-size:16px;font-weight:900;cursor:pointer}
+  .order-btn:active{transform:scale(.98)}
+  table{width:100%;border-collapse:collapse;background:#16161a;border:1px solid #26262b;border-radius:14px;overflow:hidden}
+  th,td{padding:13px;text-align:center;border-bottom:1px solid #26262b;font-size:16px}
+  th{background:#1e1e24;font-weight:900}
+  tr:last-child td{border-bottom:none}
+  .note{color:#b9b9c2;font-size:14px;margin-top:10px}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+  .step{background:#16161a;border:1px solid #26262b;border-radius:16px;padding:20px}
+  .step .n{font-size:30px;font-weight:900;color:#e63946}
+  .step h3{margin:8px 0 6px;font-size:17px}
+  .step p{color:#b9b9c2;font-size:15px;line-height:1.7}
+  form{background:#16161a;border:1px solid #26262b;border-radius:16px;padding:22px;display:grid;gap:14px}
+  label{font-size:15px;font-weight:700;color:#e8e8ee}
+  input,select,textarea{width:100%;background:#1e1e24;border:1px solid #33333c;border-radius:12px;padding:13px;color:#fff;font-size:16px;margin-top:6px}
+  input:focus,select:focus,textarea:focus{outline:2px solid #e63946;border-color:transparent}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:560px){.row{grid-template-columns:1fr}.hero h1{font-size:30px}}
+  .submit{background:#25d366;color:#06281a;border:none;border-radius:14px;padding:16px;font-size:18px;font-weight:900;cursor:pointer}
+  .submit:active{transform:scale(.98)}
+  footer{border-top:1px solid #26262b;padding:26px 18px;text-align:center;color:#8a8a94;font-size:14px}
+  footer .logo{font-size:22px;color:#f2f2f2}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <div class="logo">SIN<span>90</span></div>
+    <nav>
+      <a href="#products">المنتجات</a>
+      <a href="#sizes">المقاسات</a>
+      <a href="#order">اطلب دلوقتي</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>هودي بوكسي أوفر سايز<br>ستايل يفرض نفسه</h1>
+  <p>خامة تقيلة، قصّة واسعة، وطباعة ثابتة. اختار لونك ومقاسك واطلب في دقيقة.</p>
+  <div class="offer">عرض خاص: <s>1060 جنيه</s> 800 جنيه بس</div>
+</div>
+
+<section id="products">
+  <h2>المنتجات</h2>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="sizes">
+  <h2>جدول المقاسات</h2>
+  <table>
+    <tr><th>المقاس</th><th>عرض الصدر (سم)</th><th>الطول (سم)</th><th>طول الكم (سم)</th></tr>
+    <tr><td><b>M</b></td><td>62</td><td>68</td><td>60</td></tr>
+    <tr><td><b>L</b></td><td>65</td><td>70</td><td>62</td></tr>
+    <tr><td><b>XL</b></td><td>68</td><td>72</td><td>64</td></tr>
+  </table>
+  <p class="note">القصّة بوكسي أوفر سايز — لو بتحب اللبس مظبوط على الجسم اختار مقاس أصغر من مقاسك المعتاد.</p>
+</section>
+
+<section>
+  <h2>إزاي تطلب؟</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><h3>اختار واملأ البيانات</h3><p>اختار اللون والمقاس واملأ بياناتك في فورم الطلب تحت.</p></div>
+    <div class="step"><div class="n">2</div><h3>حوّل الديبوزيت</h3><p>لتأكيد الأوردر حوّل الديبوزيت فودافون كاش على الرقم اللي هيوصلك في رسالة التأكيد، وابعت سكرين شوت التحويل.</p></div>
+    <div class="step"><div class="n">3</div><h3>استلم وادفع الباقي</h3><p>الشحن حسب المحافظة وبيتأكد معاك قبل الشحن، وباقي المبلغ عند الاستلام.</p></div>
+  </div>
+</section>
+
+<section id="order">
+  <h2>اطلب دلوقتي</h2>
+  <form id="orderForm">
+    <div>
+      <label>الاسم بالكامل</label>
+      <input id="fName" type="text" required placeholder="اكتب اسمك">
+    </div>
+    <div class="row">
+      <div>
+        <label>رقم الموبايل</label>
+        <input id="fPhone" type="tel" required placeholder="01xxxxxxxxx">
+      </div>
+      <div>
+        <label>المحافظة</label>
+        <select id="fGov" required>
+          <option value="">اختار المحافظة</option>
+        </select>
+      </div>
+    </div>
+    <div>
+      <label>العنوان بالتفصيل</label>
+      <input id="fAddress" type="text" required placeholder="الشارع، رقم العمارة، علامة مميزة">
+    </div>
+    <div class="row">
+      <div>
+        <label>المنتج</label>
+        <select id="fProduct" required></select>
+      </div>
+      <div>
+        <label>المقاس</label>
+        <select id="fSize" required>
+          <option value="M">M</option>
+          <option value="L" selected>L</option>
+          <option value="XL">XL</option>
+        </select>
+      </div>
+    </div>
+    <div class="row">
+      <div>
+        <label>الكمية</label>
+        <select id="fQty">
+          <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+        </select>
+      </div>
+      <div>
+        <label>الإجمالي (من غير الشحن)</label>
+        <input id="fTotal" type="text" readonly value="800 جنيه">
+      </div>
+    </div>
+    <div>
+      <label>ملاحظات (اختياري)</label>
+      <textarea id="fNotes" rows="2" placeholder="أي حاجة عايز تقولها؟"></textarea>
+    </div>
+    <button class="submit" type="submit">تأكيد الأوردر على واتساب ✅</button>
+    <p class="note">بعد التأكيد هيوصلك رقم فودافون كاش لتحويل الديبوزيت، والشحن بيتحسب حسب محافظتك ويتأكد معاك قبل الشحن.</p>
+  </form>
+</section>
+
+<footer>
+  <div class="logo">SIN<span>90</span></div>
+  <p>© SIN90 — كل الحقوق محفوظة</p>
+</footer>
+
+<script>
+var PRICE = 800, OLD_PRICE = 1060;
+var WHATSAPP_NUMBER = ""; /* رقم الواتساب اللي هيستقبل الأوردرات — بصيغة دولية من غير + */
+var PRODUCTS = [
+  {img:"img/1-maroon-zip.webp",     name:"هودي بسوستة — ماروني"},
+  {img:"img/2-grey-zip.webp",       name:"هودي بسوستة — رمادي"},
+  {img:"img/3-red-pullover.webp",   name:"هودي — أحمر"},
+  {img:"img/4-maroon-pullover.webp",name:"هودي — ماروني"},
+  {img:"img/5-black-pullover.webp", name:"هودي — أسود"},
+  {img:"img/6-grey-pullover.webp",  name:"هودي — رمادي"},
+  {img:"img/7-black-zip.webp",      name:"هودي بسوستة — أسود"},
+  {img:"img/8-red-zip.webp",        name:"هودي بسوستة — أحمر"}
+];
+var GOVS = ["القاهرة","الجيزة","الإسكندرية","القليوبية","الشرقية","الدقهلية","الغربية","المنوفية","البحيرة","كفر الشيخ","دمياط","بورسعيد","الإسماعيلية","السويس","الفيوم","بني سويف","المنيا","أسيوط","سوهاج","قنا","الأقصر","أسوان","البحر الأحمر","الوادي الجديد","مطروح","شمال سيناء","جنوب سيناء"];
+
+var grid = document.getElementById("grid");
+var fProduct = document.getElementById("fProduct");
+PRODUCTS.forEach(function(p, i){
+  var card = document.createElement("div");
+  card.className = "card";
+  card.innerHTML =
+    '<img src="'+p.img+'" alt="'+p.name+'" loading="lazy">' +
+    '<div class="body"><h3>'+p.name+'</h3>' +
+    '<div class="price">'+PRICE+' جنيه<s>'+OLD_PRICE+' جنيه</s></div>' +
+    '<div class="sizes">' +
+      '<button type="button" data-s="M">M</button>' +
+      '<button type="button" data-s="L" class="on">L</button>' +
+      '<button type="button" data-s="XL">XL</button>' +
+    '</div>' +
+    '<button class="order-btn" type="button">اطلب دلوقتي</button></div>';
+  var sizeBtns = card.querySelectorAll(".sizes button");
+  var chosen = "L";
+  sizeBtns.forEach(function(b){
+    b.addEventListener("click", function(){
+      sizeBtns.forEach(function(x){ x.classList.remove("on"); });
+      b.classList.add("on");
+      chosen = b.getAttribute("data-s");
+    });
+  });
+  card.querySelector(".order-btn").addEventListener("click", function(){
+    fProduct.value = String(i);
+    document.getElementById("fSize").value = chosen;
+    document.getElementById("order").scrollIntoView({behavior:"smooth"});
+  });
+  grid.appendChild(card);
+
+  var opt = document.createElement("option");
+  opt.value = String(i);
+  opt.textContent = p.name + " — " + PRICE + " جنيه";
+  fProduct.appendChild(opt);
+});
+
+var fGov = document.getElementById("fGov");
+GOVS.forEach(function(g){
+  var o = document.createElement("option");
+  o.value = g; o.textContent = g;
+  fGov.appendChild(o);
+});
+
+var fQty = document.getElementById("fQty");
+var fTotal = document.getElementById("fTotal");
+fQty.addEventListener("change", function(){
+  fTotal.value = (PRICE * parseInt(fQty.value, 10)) + " جنيه";
+});
+
+document.getElementById("orderForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var name = document.getElementById("fName").value.trim();
+  var phone = document.getElementById("fPhone").value.trim();
+  var gov = fGov.value;
+  var address = document.getElementById("fAddress").value.trim();
+  var product = PRODUCTS[parseInt(fProduct.value, 10)].name;
+  var size = document.getElementById("fSize").value;
+  var qty = fQty.value;
+  var notes = document.getElementById("fNotes").value.trim();
+  var total = PRICE * parseInt(qty, 10);
+  var msg =
+    "أوردر جديد من موقع SIN90 🛒\n" +
+    "الاسم: " + name + "\n" +
+    "الموبايل: " + phone + "\n" +
+    "المحافظة: " + gov + "\n" +
+    "العنوان: " + address + "\n" +
+    "المنتج: " + product + "\n" +
+    "المقاس: " + size + "\n" +
+    "الكمية: " + qty + "\n" +
+    "الإجمالي من غير الشحن: " + total + " جنيه" +
+    (notes ? "\nملاحظات: " + notes : "");
+  if(!WHATSAPP_NUMBER){
+    alert("الموقع لسه بيجهز لاستقبال الأوردرات، جرّب تاني قريب.");
+    return;
+  }
+  window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg), "_blank");
+});
+</script>
+</body>
+</html>
